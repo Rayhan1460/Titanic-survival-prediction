@@ -1,0 +1,680 @@
+{
+  "dataset": {
+    "rows": 891,
+    "columns": 12,
+    "test_rows": 418,
+    "train_rows": 712,
+    "val_rows": 179,
+    "survived": 342,
+    "not_survived": 549,
+    "duplicates": 0,
+    "missing": {
+      "PassengerId": 0,
+      "Survived": 0,
+      "Pclass": 0,
+      "Name": 0,
+      "Sex": 0,
+      "Age": 177,
+      "SibSp": 0,
+      "Parch": 0,
+      "Ticket": 0,
+      "Fare": 0,
+      "Cabin": 687,
+      "Embarked": 2
+    },
+    "dtypes": {
+      "PassengerId": "int64",
+      "Survived": "int64",
+      "Pclass": "int64",
+      "Name": "object",
+      "Sex": "object",
+      "Age": "float64",
+      "SibSp": "int64",
+      "Parch": "int64",
+      "Ticket": "object",
+      "Fare": "float64",
+      "Cabin": "object",
+      "Embarked": "object"
+    },
+    "head": [
+      {
+        "PassengerId": 1,
+        "Survived": 0,
+        "Pclass": 3,
+        "Name": "Braund, Mr. Owen Harris",
+        "Sex": "male",
+        "Age": 22.0,
+        "SibSp": 1,
+        "Parch": 0,
+        "Ticket": "A/5 21171",
+        "Fare": 7.25,
+        "Cabin": null,
+        "Embarked": "S"
+      },
+      {
+        "PassengerId": 2,
+        "Survived": 1,
+        "Pclass": 1,
+        "Name": "Cumings, Mrs. John Bradley (Florence Briggs Thayer)",
+        "Sex": "female",
+        "Age": 38.0,
+        "SibSp": 1,
+        "Parch": 0,
+        "Ticket": "PC 17599",
+        "Fare": 71.2833,
+        "Cabin": "C85",
+        "Embarked": "C"
+      },
+      {
+        "PassengerId": 3,
+        "Survived": 1,
+        "Pclass": 3,
+        "Name": "Heikkinen, Miss. Laina",
+        "Sex": "female",
+        "Age": 26.0,
+        "SibSp": 0,
+        "Parch": 0,
+        "Ticket": "STON/O2. 3101282",
+        "Fare": 7.925,
+        "Cabin": null,
+        "Embarked": "S"
+      },
+      {
+        "PassengerId": 4,
+        "Survived": 1,
+        "Pclass": 1,
+        "Name": "Futrelle, Mrs. Jacques Heath (Lily May Peel)",
+        "Sex": "female",
+        "Age": 35.0,
+        "SibSp": 1,
+        "Parch": 0,
+        "Ticket": "113803",
+        "Fare": 53.1,
+        "Cabin": "C123",
+        "Embarked": "S"
+      },
+      {
+        "PassengerId": 5,
+        "Survived": 0,
+        "Pclass": 3,
+        "Name": "Allen, Mr. William Henry",
+        "Sex": "male",
+        "Age": 35.0,
+        "SibSp": 0,
+        "Parch": 0,
+        "Ticket": "373450",
+        "Fare": 8.05,
+        "Cabin": null,
+        "Embarked": "S"
+      }
+    ],
+    "tail": [
+      {
+        "PassengerId": 887,
+        "Survived": 0,
+        "Pclass": 2,
+        "Name": "Montvila, Rev. Juozas",
+        "Sex": "male",
+        "Age": 27.0,
+        "SibSp": 0,
+        "Parch": 0,
+        "Ticket": "211536",
+        "Fare": 13.0,
+        "Cabin": null,
+        "Embarked": "S"
+      },
+      {
+        "PassengerId": 888,
+        "Survived": 1,
+        "Pclass": 1,
+        "Name": "Graham, Miss. Margaret Edith",
+        "Sex": "female",
+        "Age": 19.0,
+        "SibSp": 0,
+        "Parch": 0,
+        "Ticket": "112053",
+        "Fare": 30.0,
+        "Cabin": "B42",
+        "Embarked": "S"
+      },
+      {
+        "PassengerId": 889,
+        "Survived": 0,
+        "Pclass": 3,
+        "Name": "Johnston, Miss. Catherine Helen \"Carrie\"",
+        "Sex": "female",
+        "Age": null,
+        "SibSp": 1,
+        "Parch": 2,
+        "Ticket": "W./C. 6607",
+        "Fare": 23.45,
+        "Cabin": null,
+        "Embarked": "S"
+      },
+      {
+        "PassengerId": 890,
+        "Survived": 1,
+        "Pclass": 1,
+        "Name": "Behr, Mr. Karl Howell",
+        "Sex": "male",
+        "Age": 26.0,
+        "SibSp": 0,
+        "Parch": 0,
+        "Ticket": "111369",
+        "Fare": 30.0,
+        "Cabin": "C148",
+        "Embarked": "C"
+      },
+      {
+        "PassengerId": 891,
+        "Survived": 0,
+        "Pclass": 3,
+        "Name": "Dooley, Mr. Patrick",
+        "Sex": "male",
+        "Age": 32.0,
+        "SibSp": 0,
+        "Parch": 0,
+        "Ticket": "370376",
+        "Fare": 7.75,
+        "Cabin": null,
+        "Embarked": "Q"
+      }
+    ],
+    "summary": [
+      {
+        "statistic": "count",
+        "PassengerId": 891.0,
+        "Survived": 891.0,
+        "Pclass": 891.0,
+        "Age": 714.0,
+        "SibSp": 891.0,
+        "Parch": 891.0,
+        "Fare": 891.0
+      },
+      {
+        "statistic": "mean",
+        "PassengerId": 446.0,
+        "Survived": 0.3838,
+        "Pclass": 2.3086,
+        "Age": 29.6991,
+        "SibSp": 0.523,
+        "Parch": 0.3816,
+        "Fare": 32.2042
+      },
+      {
+        "statistic": "std",
+        "PassengerId": 257.3538,
+        "Survived": 0.4866,
+        "Pclass": 0.8361,
+        "Age": 14.5265,
+        "SibSp": 1.1027,
+        "Parch": 0.8061,
+        "Fare": 49.6934
+      },
+      {
+        "statistic": "min",
+        "PassengerId": 1.0,
+        "Survived": 0.0,
+        "Pclass": 1.0,
+        "Age": 0.42,
+        "SibSp": 0.0,
+        "Parch": 0.0,
+        "Fare": 0.0
+      },
+      {
+        "statistic": "25%",
+        "PassengerId": 223.5,
+        "Survived": 0.0,
+        "Pclass": 2.0,
+        "Age": 20.125,
+        "SibSp": 0.0,
+        "Parch": 0.0,
+        "Fare": 7.9104
+      },
+      {
+        "statistic": "50%",
+        "PassengerId": 446.0,
+        "Survived": 0.0,
+        "Pclass": 3.0,
+        "Age": 28.0,
+        "SibSp": 0.0,
+        "Parch": 0.0,
+        "Fare": 14.4542
+      },
+      {
+        "statistic": "75%",
+        "PassengerId": 668.5,
+        "Survived": 1.0,
+        "Pclass": 3.0,
+        "Age": 38.0,
+        "SibSp": 1.0,
+        "Parch": 0.0,
+        "Fare": 31.0
+      },
+      {
+        "statistic": "max",
+        "PassengerId": 891.0,
+        "Survived": 1.0,
+        "Pclass": 3.0,
+        "Age": 80.0,
+        "SibSp": 8.0,
+        "Parch": 6.0,
+        "Fare": 512.3292
+      }
+    ],
+    "eda": {
+      "Sex": [
+        {
+          "group": "female",
+          "not_survived": 81,
+          "survived": 233
+        },
+        {
+          "group": "male",
+          "not_survived": 468,
+          "survived": 109
+        }
+      ],
+      "Pclass": [
+        {
+          "group": "1",
+          "not_survived": 80,
+          "survived": 136
+        },
+        {
+          "group": "2",
+          "not_survived": 97,
+          "survived": 87
+        },
+        {
+          "group": "3",
+          "not_survived": 372,
+          "survived": 119
+        }
+      ]
+    }
+  },
+  "features": [
+    "Pclass",
+    "Sex",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Embarked"
+  ],
+  "metrics": [
+    {
+      "name": "KNN",
+      "accuracy": 0.8212290502793296,
+      "precision": 0.8135593220338984,
+      "recall": 0.6956521739130435,
+      "f1": 0.75,
+      "auc": 0.8492753623188405,
+      "cv": 0.7963459076135132,
+      "matrix": [
+        [
+          99,
+          11
+        ],
+        [
+          21,
+          48
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.825,
+          "recall": 0.9,
+          "f1-score": 0.8608695652173913,
+          "support": 110.0
+        },
+        "1": {
+          "precision": 0.8135593220338984,
+          "recall": 0.6956521739130435,
+          "f1-score": 0.75,
+          "support": 69.0
+        },
+        "accuracy": 0.8212290502793296,
+        "macro avg": {
+          "precision": 0.8192796610169492,
+          "recall": 0.7978260869565217,
+          "f1-score": 0.8054347826086956,
+          "support": 179.0
+        },
+        "weighted avg": {
+          "precision": 0.8205899062588771,
+          "recall": 0.8212290502793296,
+          "f1-score": 0.8181321350497937,
+          "support": 179.0
+        }
+      }
+    },
+    {
+      "name": "Decision Tree",
+      "accuracy": 0.776536312849162,
+      "precision": 0.7543859649122807,
+      "recall": 0.6231884057971014,
+      "f1": 0.6825396825396826,
+      "auc": 0.7926877470355732,
+      "cv": 0.803378311829016,
+      "matrix": [
+        [
+          96,
+          14
+        ],
+        [
+          26,
+          43
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.7868852459016393,
+          "recall": 0.8727272727272727,
+          "f1-score": 0.8275862068965517,
+          "support": 110.0
+        },
+        "1": {
+          "precision": 0.7543859649122807,
+          "recall": 0.6231884057971014,
+          "f1-score": 0.6825396825396826,
+          "support": 69.0
+        },
+        "accuracy": 0.776536312849162,
+        "macro avg": {
+          "precision": 0.7706356054069601,
+          "recall": 0.7479578392621871,
+          "f1-score": 0.7550629447181172,
+          "support": 179.0
+        },
+        "weighted avg": {
+          "precision": 0.774357590101272,
+          "recall": 0.776536312849162,
+          "f1-score": 0.771674418177982,
+          "support": 179.0
+        }
+      }
+    },
+    {
+      "name": "Random Forest",
+      "accuracy": 0.8100558659217877,
+      "precision": 0.8723404255319149,
+      "recall": 0.5942028985507246,
+      "f1": 0.7068965517241379,
+      "auc": 0.8386034255599473,
+      "cv": 0.8230178272431793,
+      "matrix": [
+        [
+          104,
+          6
+        ],
+        [
+          28,
+          41
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.7878787878787878,
+          "recall": 0.9454545454545454,
+          "f1-score": 0.859504132231405,
+          "support": 110.0
+        },
+        "1": {
+          "precision": 0.8723404255319149,
+          "recall": 0.5942028985507246,
+          "f1-score": 0.7068965517241379,
+          "support": 69.0
+        },
+        "accuracy": 0.8100558659217877,
+        "macro avg": {
+          "precision": 0.8301096067053514,
+          "recall": 0.769828722002635,
+          "f1-score": 0.7832003419777714,
+          "support": 179.0
+        },
+        "weighted avg": {
+          "precision": 0.8204366258568089,
+          "recall": 0.8100558659217877,
+          "f1-score": 0.800677746449274,
+          "support": 179.0
+        }
+      }
+    }
+  ],
+  "tuning": [
+    {
+      "k": 3,
+      "weights": "uniform",
+      "score": 0.8005614104205654
+    },
+    {
+      "k": 3,
+      "weights": "distance",
+      "score": 0.7780852949867034
+    },
+    {
+      "k": 5,
+      "weights": "uniform",
+      "score": 0.7963459076135132
+    },
+    {
+      "k": 5,
+      "weights": "distance",
+      "score": 0.787924751305033
+    },
+    {
+      "k": 7,
+      "weights": "uniform",
+      "score": 0.799162809021964
+    },
+    {
+      "k": 7,
+      "weights": "distance",
+      "score": 0.7921304048064612
+    },
+    {
+      "k": 9,
+      "weights": "uniform",
+      "score": 0.7949374569092879
+    },
+    {
+      "k": 9,
+      "weights": "distance",
+      "score": 0.787924751305033
+    },
+    {
+      "k": 11,
+      "weights": "uniform",
+      "score": 0.8061755146262188
+    },
+    {
+      "k": 11,
+      "weights": "distance",
+      "score": 0.7935487048163103
+    },
+    {
+      "k": 13,
+      "weights": "uniform",
+      "score": 0.806175514626219
+    },
+    {
+      "k": 13,
+      "weights": "distance",
+      "score": 0.7963656062247612
+    },
+    {
+      "k": 15,
+      "weights": "uniform",
+      "score": 0.817393873731902
+    },
+    {
+      "k": 15,
+      "weights": "distance",
+      "score": 0.7977839062346105
+    },
+    {
+      "k": 17,
+      "weights": "uniform",
+      "score": 0.8229981286319316
+    },
+    {
+      "k": 17,
+      "weights": "distance",
+      "score": 0.803398010440264
+    },
+    {
+      "k": 19,
+      "weights": "uniform",
+      "score": 0.8160051216389246
+    },
+    {
+      "k": 19,
+      "weights": "distance",
+      "score": 0.8006008076430611
+    }
+  ],
+  "best": {
+    "k": 17,
+    "weights": "uniform",
+    "cv": 0.8229981286319316,
+    "validation": 0.7988826815642458
+  },
+  "groups": [
+    {
+      "group": "male",
+      "n": 118,
+      "accuracy": 0.8220338983050848,
+      "precision": 0.6153846153846154,
+      "recall": 0.3333333333333333,
+      "f1": 0.43243243243243246,
+      "support": 24,
+      "matrix": [
+        [
+          89,
+          5
+        ],
+        [
+          16,
+          8
+        ]
+      ]
+    },
+    {
+      "group": "female",
+      "n": 61,
+      "accuracy": 0.819672131147541,
+      "precision": 0.8695652173913043,
+      "recall": 0.8888888888888888,
+      "f1": 0.8791208791208791,
+      "support": 45,
+      "matrix": [
+        [
+          10,
+          6
+        ],
+        [
+          5,
+          40
+        ]
+      ]
+    }
+  ],
+  "importance": [
+    {
+      "feature": "Sex",
+      "mean": 0.17765363128491612,
+      "std": 0.041189516404841926
+    },
+    {
+      "feature": "Fare",
+      "mean": 0.0849162011173184,
+      "std": 0.013407821229050296
+    },
+    {
+      "feature": "Age",
+      "mean": 0.05530726256983236,
+      "std": 0.017568922003928917
+    },
+    {
+      "feature": "Pclass",
+      "mean": 0.04301675977653628,
+      "std": 0.018197203882572444
+    },
+    {
+      "feature": "SibSp",
+      "mean": 0.03798882681564242,
+      "std": 0.016344959595896994
+    },
+    {
+      "feature": "Parch",
+      "mean": 0.03184357541899437,
+      "std": 0.00867272329400002
+    },
+    {
+      "feature": "Embarked",
+      "mean": 0.019553072625698276,
+      "std": 0.011517054820161046
+    }
+  ],
+  "rf_importance": [
+    {
+      "feature": "cat__Sex_male",
+      "mean": 0.28734622081474
+    },
+    {
+      "feature": "cat__Sex_female",
+      "mean": 0.2292276100752889
+    },
+    {
+      "feature": "num__Fare",
+      "mean": 0.13539487892176497
+    },
+    {
+      "feature": "num__Age",
+      "mean": 0.0968628419653529
+    },
+    {
+      "feature": "cat__Pclass_3",
+      "mean": 0.08647918790633707
+    },
+    {
+      "feature": "cat__Pclass_1",
+      "mean": 0.04869499884916276
+    },
+    {
+      "feature": "num__SibSp",
+      "mean": 0.0346914863555791
+    },
+    {
+      "feature": "num__Parch",
+      "mean": 0.02681137406149654
+    },
+    {
+      "feature": "cat__Pclass_2",
+      "mean": 0.017833827681379807
+    },
+    {
+      "feature": "cat__Embarked_S",
+      "mean": 0.01748419042946785
+    },
+    {
+      "feature": "cat__Embarked_C",
+      "mean": 0.010253532309014024
+    },
+    {
+      "feature": "cat__Embarked_Q",
+      "mean": 0.008919850630416181
+    }
+  ],
+  "example": {
+    "prediction": 1
+  },
+  "environment": {
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "data_sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f"
+  }
+}
